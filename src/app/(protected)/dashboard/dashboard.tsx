@@ -74,12 +74,12 @@ const Dashboard = ({ data }: { data: ContestantsData }) => {
 						</span>
 					</div>
 					<UserCheckboxGroup
-						name={data[position - 1].label}
-						selectedValue={userSelection[data[position - 1].label]}
+						name={data[position - 1]?.label}
+						selectedValue={userSelection[data[position - 1]?.label]}
 						setFieldValue={(selection: string) => {
-							setSelection(data[position - 1].label, selection);
+							setSelection(data[position - 1]?.label, selection);
 						}}
-						values={data[position - 1].data}
+						values={data[position - 1]?.data}
 					/>
 				</div>
 				<div className="flex justify-between">
@@ -89,7 +89,7 @@ const Dashboard = ({ data }: { data: ContestantsData }) => {
 					{position < data.length ? (
 						<Button
 							onClick={incrementPosition}
-							isDisabled={!userSelection[data[position - 1].label]}
+							isDisabled={!userSelection[data[position - 1]?.label]}
 						>
 							Next
 						</Button>

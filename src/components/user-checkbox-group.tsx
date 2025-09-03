@@ -31,7 +31,7 @@ const UserCheckboxGroup = ({
 			}}
 			{...props}
 		>
-			{values.map((value, index) => (
+			{values?.map((value, index) => (
 				<UserCheckbox
 					key={index}
 					value={value.candidate_id}
